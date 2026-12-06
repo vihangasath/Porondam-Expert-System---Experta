@@ -1,0 +1,2 @@
+# Python 3.9 recommended for experta==1.9.4 compatibility
+experta==1.9.4

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="1100" fill="#ffffff"/>
+<text x="800" y="42" font-size="30" font-weight="700" fill="#1f2937" text-anchor="middle">Porondam Expert System: Architecture</text>
+
+<!-- Actors -->
+<rect x="330" y="70" width="360" height="74" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="510" y="114" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">User (couple or family)</text>
+<rect x="910" y="70" width="360" height="74" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="1090" y="114" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Domain expert (astrologer)</text>
+
+<!-- User Interface -->
+<rect x="150" y="200" width="1300" height="130" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="800" y="230" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">User Interface</text>
+<text x="800" y="252" font-size="15" font-weight="400" fill="#c2410c" text-anchor="middle">web_ui.py</text>
+<text x="800" y="280" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Web pages: Consultation · Quick check · Knowledge base · Learning · ES qualities</text>
+<text x="800" y="304" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Birth date/time/place inputs with dynamic component fallback · CLI in porondam_es.py</text>
+
+<!-- Actor <-> UI arrows -->
+<path d="M510 144V198" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="510,198 504,186 516,186"/><polygon fill="#475569" points="510,144 516,156 504,156"/>
+<text x="522" y="177" font-size="15" font-weight="400" fill="#475569" text-anchor="start">birth details / answers / results</text>
+<path d="M1090 144V198" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="1090,198 1084,186 1096,186"/><polygon fill="#475569" points="1090,144 1096,156 1084,156"/>
+<text x="1102" y="177" font-size="15" font-weight="400" fill="#475569" text-anchor="start">rules, reviews, approvals</text>
+
+<!-- Middle Row -->
+<rect x="60" y="400" width="430" height="215" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="275" y="430" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Consultation Module</text>
+<text x="275" y="452" font-size="15" font-weight="400" fill="#7c3aed" text-anchor="middle">consultation.py</text>
+<text x="275" y="480" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Backward chaining: asks birth details first</text>
+<text x="275" y="504" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Falls back to components &amp; birth star</text>
+<text x="275" y="528" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Flags contradictions · Evidence confidence</text>
+<text x="275" y="552" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Why not · What if · Next steps</text>
+
+<rect x="585" y="400" width="430" height="215" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="800" y="430" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Inference Engine</text>
+<text x="800" y="452" font-size="15" font-weight="400" fill="#2563eb" text-anchor="middle">porondam_es.py</text>
+<text x="800" y="480" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Experta (Rete): forward chaining</text>
+<text x="800" y="504" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Salience-based conflict resolution</text>
+<text x="800" y="528" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Handles incomplete info &amp; birth charts</text>
+<text x="800" y="552" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Builds HOW trace &amp; compiles learned rules</text>
+
+<rect x="1110" y="400" width="430" height="215" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="1325" y="430" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Knowledge Acquisition</text>
+<text x="1325" y="452" font-size="15" font-weight="400" fill="#16a34a" text-anchor="middle">knowledge.py</text>
+<text x="1325" y="480" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Expert adds, disables, deletes rules</text>
+<text x="1325" y="504" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Saves reviewed cases</text>
+<text x="1325" y="528" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Rule induction proposes new rules</text>
+<text x="1325" y="552" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Human approval before adding</text>
+
+<!-- UI <-> Middle Row arrows -->
+<path d="M275 330V398" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="275,398 269,386 281,386"/><polygon fill="#475569" points="275,330 281,342 269,342"/>
+<text x="287" y="370" font-size="15" font-weight="400" fill="#475569" text-anchor="start">questions / answers</text>
+<path d="M800 330V398" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="800,398 794,386 806,386"/><polygon fill="#475569" points="800,330 806,342 794,342"/>
+<text x="812" y="370" font-size="15" font-weight="400" fill="#475569" text-anchor="start">birth inputs / facts / report</text>
+<path d="M1325 330V398" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="1325,398 1319,386 1331,386"/><polygon fill="#475569" points="1325,330 1331,342 1319,342"/>
+<text x="1337" y="370" font-size="15" font-weight="400" fill="#475569" text-anchor="start">manage knowledge</text>
+
+<!-- Consultation -> Inference Engine -->
+<path d="M490 500H583" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="583,500 571,506 571,494"/>
+<text x="537" y="488" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">facts</text>
+
+<!-- Lower-Middle Row: Birth Chart Engine + Working Memory -->
+<rect x="130" y="675" width="360" height="150" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="310" y="705" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Astronomical Birth Chart Engine</text>
+<text x="310" y="727" font-size="15" font-weight="400" fill="#0d9488" text-anchor="middle">astrology.py</text>
+<text x="310" y="754" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Meeus Ch.47 Moon + Lahiri ayanamsha</text>
+<text x="310" y="777" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Place timezone lookup (zoneinfo)</text>
+<text x="310" y="800" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Derives Nakshatra, Rashi, Gana, Nadi, Rajju</text>
+
+<rect x="585" y="685" width="430" height="130" rx="12" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+<text x="800" y="715" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Working Memory</text>
+<text x="800" y="737" font-size="15" font-weight="400" fill="#ca8a04" text-anchor="middle">facts during one run</text>
+<text x="800" y="765" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">MatchInput · PorondamResult</text>
+<text x="800" y="789" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">CriticalDosha · ConflictOverride</text>
+
+<!-- Consultation <-> Birth Chart Engine -->
+<path d="M310 615V673" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="310,673 304,661 316,661"/><polygon fill="#475569" points="310,615 316,627 304,627"/>
+<text x="322" y="650" font-size="14" font-weight="400" fill="#475569" text-anchor="start">birth details / profile</text>
+
+<!-- Birth Chart Engine -> Inference Engine -->
+<path d="M490 735H538V575H583" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="583,575 571,581 571,569"/>
+<text x="537" y="564" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">chart</text>
+
+<!-- Inference Engine <-> Working Memory -->
+<path d="M800 615V683" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="800,683 794,671 806,671"/><polygon fill="#475569" points="800,615 806,627 794,627"/>
+<text x="812" y="654" font-size="15" font-weight="400" fill="#475569" text-anchor="start">assert / match</text>
+
+<!-- Knowledge Base -->
+<rect x="60" y="880" width="1480" height="190" rx="14" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="800" y="908" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">KNOWLEDGE BASE</text>
+
+<rect x="85" y="925" width="435" height="125" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="302" y="955" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Birth Star &amp; Place Facts</text>
+<text x="302" y="977" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">knowledge.py · astrology.py</text>
+<text x="302" y="1005" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">27 Nakshatras (Gana, Nadi, Rajju) &amp; Places</text>
+
+<rect x="585" y="925" width="430" height="125" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="800" y="955" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Built-in Rules</text>
+<text x="800" y="977" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">porondam_es.py</text>
+<text x="800" y="1005" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">IF-THEN Porondam and conflict rules</text>
+
+<rect x="1110" y="925" width="400" height="125" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="1310" y="955" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Learned Rules and Cases</text>
+<text x="1310" y="977" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">knowledge_store.json</text>
+<text x="1310" y="1005" font-size="16" font-weight="400" fill="#1f2937" text-anchor="middle">Persist between runs</text>
+
+<!-- KB arrows -->
+<path d="M102 925V617" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="102,617 108,629 96,629"/>
+<text x="112" y="750" font-size="14" font-weight="400" fill="#475569" text-anchor="start" transform="rotate(-90 112 750)">star facts</text>
+
+<path d="M310 925V827" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="310,827 316,839 304,839"/>
+<text x="322" y="860" font-size="14" font-weight="400" fill="#475569" text-anchor="start">stars &amp; places</text>
+
+<path d="M920 925V852H1042V582H1017" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="1017,582 1029,576 1029,588"/>
+<text x="1034" y="725" font-size="14" font-weight="400" fill="#475569" text-anchor="start" transform="rotate(-90 1034 725)">rules</text>
+
+<path d="M1325 617V923" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="1325,923 1319,911 1331,911"/><polygon fill="#475569" points="1325,617 1331,629 1319,629"/>
+<text x="1337" y="755" font-size="15" font-weight="400" fill="#475569" text-anchor="start">save / load</text>
+
+<path d="M1110 985H1074V535H1017" fill="none" stroke="#475569" stroke-width="2"/><polygon fill="#475569" points="1017,535 1029,529 1029,541"/>
+<text x="1086" y="745" font-size="14" font-weight="400" fill="#475569" text-anchor="start" transform="rotate(-90 1086 745)">learned rules</text>
+</svg>

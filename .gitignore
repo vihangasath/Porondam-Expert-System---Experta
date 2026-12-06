@@ -1,0 +1,16 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor files
+.DS_Store
+
+# Runtime generated knowledge stores
+knowledge_store.json
+demo_store.json
+
+# Course materials / non-repo reference documents
+IT 3610 - Expert Systems-2026.pptx
+Sri Lankan Expert Systems.pdf
