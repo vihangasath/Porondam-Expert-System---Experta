@@ -2,6 +2,10 @@
 
 A rule-based Expert System built with **Python (3.9)** and **Experta** (a CLIPS-inspired forward-chaining shell) for traditional Sri Lankan astrological matchmaking (*Porondam*).
 
+## Demo Video
+
+- Watch the walkthrough on YouTube: [Porondam Expert System Demo](https://youtu.be/rszBUNU0A3M) (https://youtu.be/rszBUNU0A3M)
+
 ## Project Structure
 
 - `astrology.py` — Pure-Python sidereal Moon and birth-place calculation (Lahiri ayanamsha + `zoneinfo`) deriving Nakshatra, Pada, Rashi, Gana, Nadi, and Rajju from birth date, time, and place.
